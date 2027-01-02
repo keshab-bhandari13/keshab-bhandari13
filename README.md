@@ -67,16 +67,11 @@ I'm a **Computer Engineering undergraduate at Pokhara University** interested in
 
 ## 📊 GitHub Statistics
 
+
 <div align="center">
-
-<!-- Private metrics require an authenticated, self-hosted stats service. -->
-
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=keshab-bhandari13&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&include_all_commits=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=keshab-bhandari13&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=keshab-bhandari13&theme=tokyonight&hide_border=true)
-
+  <img height="185" src="https://github-readme-stats-eight-theta.vercel.app/api?username=keshab-bhandari13&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" alt="Keshab's GitHub Stats" />
+</br>
+  <img height="185" src="https://streak-stats.demolab.com?user=keshab-bhandari13&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
